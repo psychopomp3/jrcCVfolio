@@ -1,0 +1,49 @@
+@font-face {
+    font-family: 'Prenom';
+    src: url('jrcv23_prenom.eot');
+    src: url('jrcv23_prenom.eot?#iefix') format('embedded-opentype'),
+        url('jrcv23_prenom.woff2') format('woff2'),
+        url('jrcv23_prenom.woff') format('woff'),
+        url('jrcv23_prenom.ttf') format('truetype');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nom2';
+    src: url('jrcv23_nom2.eot');
+    src: url('jrcv23_nom2.eot?#iefix') format('embedded-opentype'),
+        url('jrcv23_nom2.woff2') format('woff2'),
+        url('jrcv23_nom2.woff') format('woff'),
+        url('jrcv23_nom2.ttf') format('truetype');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nom1';
+    src: url('jrcv23_nom1.eot');
+    src: url('jrcv23_nom1.eot?#iefix') format('embedded-opentype'),
+        url('jrcv23_nom1.woff2') format('woff2'),
+        url('jrcv23_nom1.woff') format('woff'),
+        url('jrcv23_nom1.ttf') format('truetype');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Titres';
+    src: url('jrcv23_titres.eot');
+    src: url('jrcv23_titres.eot?#iefix') format('embedded-opentype'),
+        url('jrcv23_titres.woff2') format('woff2'),
+        url('jrcv23_titres.woff') format('woff'),
+        url('jrcv23_titres.ttf') format('truetype');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Texte';
+    src: url('jrcv23_texte.eot');
+    src: url('jrcv23_texte.eot?#iefix') format('embedded-opentype'),
+        url('jrcv23_texte.woff2') format('woff2'),
+        url('jrcv23_texte.woff') format('woff'),
+        url('jrcv23_texte.ttf') format('truetype');
+    font-display: swap;
+}

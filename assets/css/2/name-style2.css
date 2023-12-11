@@ -1,0 +1,65 @@
+/* ---------------------------------------------------------------------------------------- */
+/* NAME section                                                                             */
+/* ---------------------------------------------------------------------------------------- */
+#name {
+    background-color: rgba(0,128,128,0);
+    /* width: inherit; */
+    width: 100vh; /*ini 164vh*/
+    height: 16vh; /*ini 18vh*/
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, 0);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    text-align: center;
+    vertical-align: bottom;
+    margin: 0;
+    padding: 0;
+}
+#name :nth-child(1) {
+    /* background-color: lawngreen; */
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    height: fit-content;
+    padding-bottom: 1.3vh; /*ini 1.6vh*/
+}
+#prenom {
+    font-family: 'Prenom';
+    font-style: italic;
+    font-size: 4.1vh; /*ini 4.4vh*/
+    letter-spacing: .15vh;
+    color: rgba(198,0,0,.8);
+    margin-right: 2vh;
+    position: relative;
+    /* transform: translateY(-0.5vh); */
+}
+#nom {
+    font-family: 'Nom2';
+    text-transform: uppercase;
+    font-style: normal;
+    font-size: 2.9vh; /*ini 3.0vh*/
+    letter-spacing: .3vh;
+}
+h1 {
+    background-color: rgba(198,0,0,.8);
+    color: white;
+    font-family: 'Titres'/* , Arial, Helvetica, sans-serif */;
+    font-weight: normal;
+    font-size: 1.9vh; /*ini 2.1vh*/
+    letter-spacing: .5vh;
+    text-transform: uppercase;
+    text-align: center;
+    width: 100%;
+    height: fit-content;
+    margin: 0;
+    padding: 1vh 0;
+}
+#name :nth-child(3) {
+    /* background-color: rgba(128,128,128,.4); */
+    background-color: rgba(255,255,255,.5);
+    height: fit-content;
+    padding: 1vh 0;
+}

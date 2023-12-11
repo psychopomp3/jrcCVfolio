@@ -1,0 +1,112 @@
+/* ---------------------------------------------------------------------------------------- */
+/* INDEX                                                                                    */
+/* ---------------------------------------------------------------------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    /* color: white; */
+    background-color: rgba(0,0,0,0);
+    box-sizing: border-box;
+    font-family: 'Texte', Calibri, Arial, Helvetica, sans-serif;
+    font-size: 1.8vh;
+}
+
+body {
+    /* background-color: rgb(32, 32, 30); */
+    /* background-color: rgb(128, 128, 128); */
+    background-image: url(../../img/midgraydeg.svg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    padding: 0;
+/*     font-family: "Bitstream Vera Sans", Verdana, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale; */
+    width: 100vw;
+    max-width: 100vw;
+    height: 100vh;
+    max-height: 100vh;
+    overflow: hidden;
+    display: flex;
+}
+
+#root {
+    width: 82vh; /*84*/
+    height: 82vh; /*84*/
+    /*     height: fit-content;
+    min-height: 50%; */
+    margin: 18vh auto 0 auto; /*16*/
+    background-color: rgba(128,0,0,0);;
+    background-image: url(../../img/bg-psd_wbp.webp);
+    /* background-image: url(../../img/whot.png); */
+    /* background-image: url(../../img/redzone.png); */
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    /* border-radius: 10px; */
+    /* box-shadow: 0px 2px 8px -0px #000; */
+}
+
+section {
+    /* border: 2px solid darkgray; */
+    z-index: 1;
+    /* background-color: rgba(128,128,128,.4); */
+    background-color: rgba(255, 255, 255, .4);
+    padding: 1.5vh;
+}
+
+.sectionTitle {
+    background-color: rgba(198, 0, 0, .8);
+    color: white;
+    position: absolute;
+    display: flex;
+}
+
+.sectionTitle h2 {
+    /* visibility: hidden; */
+    display: none;
+    color: white;
+    font-family: 'Titres';
+    font-weight: normal;
+    letter-spacing: .2vh;
+    text-align: center;
+    vertical-align: middle;
+    padding: 1vh;
+    margin: auto 0;
+    z-index: 2;
+}
+
+.glyph {
+    background-color: rgba(198,0,0,1);
+    width: 9vh;
+    height: 9vh;
+    display: flex;
+}
+.glyph svg {
+    width: 60%;
+    height: 60%;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: auto;
+    padding: 0;
+}
+
+h3 {
+    /* background-color: rgba(0,0,0,0.3); */
+    /* color: orangered; */
+    font-family: 'Titres';
+    font-weight: normal;
+    font-size: 1.5vh;
+    letter-spacing: .2vh;
+    text-transform: uppercase;
+    margin: 0 0 .2vh 0;
+}
+
+

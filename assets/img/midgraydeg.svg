@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Calque_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="3968px" height="2160px" viewBox="0 0 3968 2160" enable-background="new 0 0 3968 2160" xml:space="preserve">
+<radialGradient id="SVGID_1_" cx="-4.5203" cy="-471.0979" r="2492.677" gradientTransform="matrix(0 1 1 0 2467.0991 -121.5991)" gradientUnits="userSpaceOnUse">
+	<stop  offset="0" style="stop-color:#C6C7C8"/>
+	<stop  offset="1" style="stop-color:#707173"/>
+</radialGradient>
+<rect x="0.001" y="0.001" fill="url(#SVGID_1_)" width="3967.999" height="2159.999"/>
+<linearGradient id="SVGID_2_" gradientUnits="userSpaceOnUse" x1="1984.0002" y1="0.0012" x2="1984.0001" y2="2160.0007">
+	<stop  offset="0" style="stop-color:#CCCCCC"/>
+	<stop  offset="1" style="stop-color:#707173"/>
+</linearGradient>
+<rect x="0.001" y="0.001" opacity="0.5" fill="url(#SVGID_2_)" width="3967.999" height="2159.999"/>
+</svg>
