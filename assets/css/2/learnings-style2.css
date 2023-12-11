@@ -11,7 +11,7 @@
     height: 30.7vh; /*ini 28*/
     max-height: 30.7vh; /*ini 28*/
     overflow-y: hidden;
-    text-align: right;
+    text-align: left; /*ini right*/
     /* display: flex; */
     /* flex-direction: row-reverse; */
     justify-content: flex-end;
@@ -33,7 +33,10 @@
     height: 75%;
 }
 
-.XPbloc img {
+.XPbloc  {
+    padding-bottom: .3vh;
+}
+.XPbloc div {
     background-color: darkcyan;
 }
 
@@ -44,61 +47,79 @@
     /* display: flex; */
     /* flex-direction: column; */
     /* justify-content: flex-end; */
-    padding: 0 0 .3vh 1.5vh; /*ini 0 1vh 0 1.5vh*/
-    margin: 0 0 .5vh 0;
+    margin-bottom: .5vh;
+    padding-left: 1.5vh; /*ini 0 1vh 0 1.5vh*/
     border-bottom: .3vh solid gray;
     text-align: left;
 }
-#learnings div:nth-child(2) img {
-    /* height: 6vh; */
-    width: 10vh;
+#learnings div:nth-child(2) div {
+    background-image: url(../../img/jlng_ceppic.webp);
+    background-size: contain;
+    background-position: left center;
+    background-repeat: no-repeat;
+    width: 17.5vh;
+    height: 7vh; /*ini 9vh*/
+    margin-left: 1vh;
     float: right;
-    margin: 0 8vh 0 1vh;
 }
 #learnings div:nth-child(3) {
-    display: none;
+    /* display: none; */
     background-color: aquamarine;
     width: 100%; /*pre 40vh*/ /*ini41*/
     /* height: 7vh; */
     list-style: none;
-    overflow-y: hidden;
-    margin-bottom: .3vh;
-    vertical-align: middle;
+    /* overflow-y: hidden; */
+    /* vertical-align: middle; */
     margin-bottom: .5vh;
-    padding-right: 1vh;
     border-bottom: .3vh solid gray;
 }
-#learnings div:nth-child(3) img {
-    float: left;
-    height: 5vh; /*pre 100%*/
+#learnings div:nth-child(3) div {
+    background-image: url(../../img/jlng_OCR2.webp);
+    background-size: contain;
+    background-position: left center;
+    background-repeat: no-repeat;
+    width: 13.2vh;
+    height: 4vh;
     margin-right: 1vh;
+    float: left;
 }
 #learnings div:nth-child(4) {
     background-color: violet;
     width: 100%; /*pre40vh*/ /*ini41*/
-    height: 4vh; /*pre6vh*/
+    /* height: 4vh; */ /*pre6vh*/
+    height: fit-content;
     list-style: none;
-    overflow-y: hidden;
+    text-align: right;
+    /* overflow-y: hidden; */
     margin-bottom: .5vh;
-    padding-right: 1vh;
     border-bottom: .3vh solid gray;
 }
-#learnings div:nth-child(4) img {
-    float: left;
-    height: 100%;
-    margin-right: 1vh;
+#learnings div:nth-child(4) div {
+    background-image: url(../../img/jlng_demos.webp);
+    background-size: cover;
+    background-position: right center;
+    background-repeat: no-repeat;
+    width: 9vh;
+    height: 4vh;
+    margin-left: 1vh;
+    float: right;
 }
 #learnings div:nth-child(5) {
     background-color: burlywood;
-    width: 40vh; /*ini41*/
-    height: 11vh;
+    width: 100%; /*pre40vh*/ /*ini41*/
+    /* height: 11vh; */
     list-style: none;
-    display: flex;
+/*     display: flex;
     flex-direction: column;
-    justify-content: flex-end;
-    padding-right: 1vh;
+    justify-content: flex-end; */
 }
-#learnings div:nth-child(5) img {
-    width: 22vh;
-    float: none;
+#learnings div:nth-child(5) div {
+    background-image: url(../../img/jlng_centralemed2.webp);
+    background-size: contain;
+    background-position: left center;
+    background-repeat: no-repeat;
+    width: 9vh;
+    height: 5.8vh;
+    margin-right: 1vh;
+    float: left;
 }

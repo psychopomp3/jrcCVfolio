@@ -28,7 +28,7 @@
     /* background-color: indigo; */
     width: 100%; /*pre34 ini36 min28*/
     margin: 0 0 .5vh 0;
-    padding: 0 1.6vh .3vh 1.6vh;
+    padding: 0 0 .3vh 0; /*ini 0 1.6vh .3vh 1.6vh*/
     border-bottom: .3vh solid gray;
     list-style: none;
 }
@@ -43,7 +43,11 @@
     margin-right: 1vh;
     float: left;
 }
-#hypnopompe li:nth-child(3) {
+#hypnopompe :nth-child(2) {
+    background-color: khaki;
+    padding-top: .5vh;
+}
+#hypnopompe li {
     background-color: orangered;
 }
 
@@ -51,7 +55,7 @@
     background-color: azure;
     width: 100%; /*ini36vh min35*/
     margin-top: 0px;
-    padding: 0 1.6vh;
+    padding: 0 0 0 1.6vh; /*ini 0 1.6vh*/
 }
 #protomed div:first-child {
     background-color: mediumvioletred;
@@ -69,8 +73,9 @@
 }
 #protomed div:nth-child(2) {
     background-color: orange;
+    padding-top: 1.6vh;
 }
 #protomed div:last-child {
     background-color: tomato;
-    margin-top: 1vh;
+    margin-top: .7vh;
 }
