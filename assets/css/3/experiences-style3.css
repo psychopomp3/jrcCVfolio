@@ -6,10 +6,10 @@
     position: absolute;
     top: 50%;
     left: 50%;
-    transform: translate(9.7vh, -8.7vh); /*pre 10vh, -8vh*/
-    width: 40.3vh; /*pre72*/ /*init74 min66*/
-    height: 49.2vh; /*pre47*/ /*ini48*/
-    max-height: 49.2vh; /*pre47*/ /*ini48*/
+    transform: translate(7.8vh, -6.4vh); /*pre 10vh, -8vh*/
+    width: 29.2vh; /*pre72*/ /*init74 min66*/
+    height: 46.9vh; /*pre47*/ /*ini48*/
+    max-height: 46.9vh; /*pre47*/ /*ini48*/
     overflow-y: hidden;
     display: flex;
     flex-direction: column; /*pre row*/
@@ -34,18 +34,18 @@
 }
 #hypnopompe div:first-child {
     background-color: palevioletred;
-    width: 22vh;
-    height: 8vh; /*ini 9vh*/
+    width: 100%;
+    height: 5.6vh; /*ini 9vh*/
     background-image: url(../../img/jxp_H7-Text_404040_h220px.webp);
     background-size: contain;
-    background-position: right center;
+    background-position: 65% center;
     background-repeat: no-repeat;
     margin-right: 1vh;
-    float: left;
+    /* float: left; */
 }
 #hypnopompe :nth-child(2) {
     background-color: khaki;
-    padding-top: .5vh;
+    /* padding-top: .5vh; */
 }
 #hypnopompe li {
     background-color: orangered;
@@ -55,25 +55,25 @@
     background-color: azure;
     width: 100%; /*ini36vh min35*/
     margin-top: 0px;
-    padding: 0 0 0 1.6vh; /*ini 0 1.6vh*/
+    padding: 0 0 0 .6vh; /*ini 0 1.6vh*/
 }
 #protomed div:first-child {
     background-color: mediumvioletred;
-    width: 22vh;
-    height: 5vh; /*ini 6vh*/
+    width: 100%;
+    height: 3.4vh; /*ini 6vh*/
     background-image: url(../../img/jxp_ptm_h120px.webp);
     background-size: contain;
-    background-position: right center;
+    background-position: 70% center;
     background-repeat: no-repeat;
     margin-right: 1vh;
     position: relative;
-    float: left;
-    transform: translateX(-1.5vh);
+    /* float: left; */
+    /* transform: translateX(-1.5vh); */
 
 }
 #protomed div:nth-child(2) {
     background-color: orange;
-    padding-top: 1.6vh;
+    /* padding-top: 1.6vh; */
 }
 #protomed div:last-child {
     background-color: tomato;
