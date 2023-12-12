@@ -8,7 +8,7 @@
     background-color: rgba(0,0,0,0);
     box-sizing: border-box;
     font-family: 'Texte', Calibri, Arial, Helvetica, sans-serif;
-    font-size: 1.6vh;
+    font-size: 1.3vh;
 }
 
 body {
@@ -38,11 +38,11 @@ body {
     min-height: 50%; */
     margin: 16vh auto 0 auto; /*ini 18vh*/
     background-color: rgba(128,0,0,0);;
-    background-image: url(../../img/bg-psd_wbp.webp);
+    /* background-image: url(../../img/bg-psd_wbp.webp); */
     /* background-image: url(../../img/whot.png); */
-    /* background-image: url(../../img/redzone.png); */
-    background-size: 73vh; /*ini contain*/
-    background-position: center 0; /*ini center*/
+    background-image: url(../../img/redzone.png);
+    background-size: 60vh; /*ini contain*/
+    background-position: center; /*ini center*/
     background-repeat: no-repeat;
     display: flex;
     flex-direction: column;
@@ -84,8 +84,8 @@ section {
 
 .glyph {
     background-color: rgba(198,0,0,1);
-    width: 8.6vh; /*init 9vh*/
-    height: 8.6vh; /*init 9vh*/
+    width: 7vh; /*init 9vh*/
+    height: 7vh; /*init 9vh*/
     display: flex;
     z-index: 2;
 }
@@ -104,7 +104,7 @@ h3 {
     /* color: orangered; */
     font-family: 'Titres';
     font-weight: normal;
-    font-size: 1.3vh; /*ini 1.5vh*/
+    font-size: 1.1vh; /*ini 1.5vh*/
     letter-spacing: .2vh;
     text-transform: uppercase;
     margin: 0 0 .2vh 0;

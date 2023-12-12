@@ -6,10 +6,10 @@
     position: absolute;
     bottom: 50%;
     left: 50%;
-    transform: translate(9.7vh, -17vh); /* ini 43vh, -17vh */
-    width: 40.3vh; /*ini 39vh*/
-    height: 11vh; /*pre 22*/ /*ini 23*/
-    max-height: 11vh; /*pre 22*/ /*ini 23*/
+    transform: translate(7.8vh, -13.5vh); /* ini 43vh, -17vh */
+    width: 23.7vh; /*ini 39vh*/
+    height: 13vh; /*pre 22*/ /*ini 23*/
+    max-height: 13vh; /*pre 22*/ /*ini 23*/
     display: flex;
     justify-content: flex-end;
     align-items: center;
@@ -26,15 +26,15 @@
 }
 
 .iconHobby {
-    width: 5.2vh; /*ini 9vh*/
-    height: 5.2vh; /*ini 9vh*/
+    width: 5.3vh; /*ini 9vh*/
+    height: 5.3vh; /*ini 9vh*/
     max-width: 201px;
     max-height: 201px;
     background-color: antiquewhite;
     background-size: contain;
     background-position: center;
     background-repeat: no-repeat;
-    margin: 0 -0.4vh;
+    margin: .2vh 0;
 }
 
 #hobbiesIconsContainer {
@@ -66,9 +66,9 @@
 
 #hobbiesIconsContainer :nth-child(odd) {
     background-color: blueviolet;
-    transform: translateY(-1.6vh);
+    /* transform: translateY(-1.6vh); */
 }
 #hobbiesIconsContainer :nth-child(even) {
     background-color: purple;
-    transform: translateY(1.6vh);
+    /* transform: translateY(1.6vh); */
 }
