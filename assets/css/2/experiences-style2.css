@@ -34,12 +34,12 @@
 }
 #hypnopompe div:first-child {
     background-color: palevioletred;
+    width: 22vh;
+    height: 8vh; /*ini 9vh*/
     background-image: url(../../img/jxp_H7-Text_404040_h220px.webp);
     background-size: contain;
     background-position: right center;
     background-repeat: no-repeat;
-    width: 20vh;
-    height: 8vh; /*ini 9vh*/
     margin-right: 1vh;
     float: left;
 }
@@ -59,12 +59,12 @@
 }
 #protomed div:first-child {
     background-color: mediumvioletred;
+    width: 22vh;
+    height: 5vh; /*ini 6vh*/
     background-image: url(../../img/jxp_ptm_h120px.webp);
     background-size: contain;
     background-position: right center;
     background-repeat: no-repeat;
-    width: 22vh;
-    height: 5vh; /*ini 6vh*/
     margin-right: 1vh;
     position: relative;
     float: left;

@@ -33,7 +33,7 @@
     height: 75%;
 }
 
-.XPbloc img {
+.LNGbloc div {
     background-color: darkcyan;
 }
 
@@ -44,56 +44,78 @@
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
-    padding: 0 1vh 0 1.5vh;
     float: right;
     margin-bottom: .5vh;
+    padding: 0 1vh 0 1.7vh;
 }
-#learnings div:nth-child(2) img {
-    /* height: 6vh; */
-    width: 10vh;
+#learnings div:nth-child(2) div {
+    width: 12vh;
+    height: 8vh;
+    background-image: url(../../img/jlng_ceppic.webp);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
     margin-bottom: .3vh;
 }
 #learnings div:nth-child(3) {
     background-color: aquamarine;
     width: 40vh; /*ini41*/
-    height: 7vh;
+    /* height: 7vh; */
     list-style: none;
     overflow-y: hidden;
     margin-bottom: .3vh;
     vertical-align: middle;
     margin-bottom: .5vh;
-    padding-right: 1vh;
+    padding: 0 1vh .3vh 0;
+    border-bottom: .3vh solid gray;
 }
-#learnings div:nth-child(3) img {
-    float: left;
-    height: 100%;
+#learnings div:nth-child(3) div {
+    width: 10vh;
+    height: 6vh;
+    background-image: url(../../img/jlng_OCR1.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     margin-right: 1vh;
+    float: left;
 }
 #learnings div:nth-child(4) {
     background-color: violet;
     width: 40vh; /*ini41*/
-    height: 6vh;
+    /* height: 5.6vh; */
     list-style: none;
-    overflow-y: hidden;
+    /* overflow-y: hidden; */
     margin-bottom: .5vh;
-    padding-right: 1vh;
+    padding: 0 1vh .3vh 0;
+    border-bottom: .3vh solid gray;
 }
-#learnings div:nth-child(4) img {
-    float: left;
-    height: 100%;
+#learnings div:nth-child(4) div {
+    width: 10vh;
+    height: 5.5vh;
+    background-image: url(../../img/jlng_demos.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     margin-right: 1vh;
+    float: left;
 }
 #learnings div:nth-child(5) {
     background-color: burlywood;
     width: 40vh; /*ini41*/
-    height: 11vh;
+    /* height: 11vh; */
     list-style: none;
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
     padding-right: 1vh;
 }
-#learnings div:nth-child(5) img {
-    width: 22vh;
-    float: none;
+#learnings div:nth-child(5) div {
+    width: 20vh;
+    height: 5.8vh;
+    background-image: url(../../img/jlng_centralemed3.webp);
+    background-size: contain;
+    background-position: left center;
+    background-repeat: no-repeat;
+    /* margin-bottom: .3vh; */
+    float: left;
 }

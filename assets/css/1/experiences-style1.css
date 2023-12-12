@@ -47,7 +47,7 @@
     background-color: azure;
     width: 36vh; /*ini36 min35*/
     margin-top: 0px;
-    padding: 0 1.6vh;
+    padding-left: 1.6vh;
 }
 #protomed div:first-child {
     background-color: mediumvioletred;
@@ -64,4 +64,9 @@
 #protomed div:last-child {
     background-color: tomato;
     margin-top: 1vh;
+}
+
+#hypnopompe h3, #protomed h3 {
+    color: blueviolet;
+    margin: 1.5vh 0 1vh 0;
 }
