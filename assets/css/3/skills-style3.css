@@ -5,13 +5,13 @@
     position: absolute;
     bottom: 50%;
     right: 50%;
-    transform: translate(-5.8vh, 0.3vh); /*range -3.6vw à 6vw*/ /*ini -6vh, 1vh*/
-    width: 44vh; /*pre 76vh*/
-    height: 40.7vh; /*pre 40vh*/
-    max-height: 40.7vh; /*pre 40vh*/
+    transform: translate(-4.6vh, 0.8vh); /*range -3.6vw à 6vw*/ /*ini -6vh, 1vh*/
+    width: 32.5vh; /*pre 76vh*/
+    height: 41.2vh; /*pre 40vh*/
+    max-height: 41.2vh; /*pre 40vh*/
     overflow-y: hidden;
-    display: flex;
-    flex-direction: row-reverse;
+    /* display: flex; */
+    /* flex-direction: row-reverse; */
     /* justify-content: flex-start; */
     /* align-items: end; */
 }
@@ -19,43 +19,47 @@
     background-color: slateblue;
     text-align: end;
     list-style: none;
-    width: 19.5vh;
+    width: 100%; /*pre 19.5vh*/
     /* height: fit-content; */
     float: left;
 }
 #mainSkills li {
-    margin: 2vh 0;
+    margin: 0 0 1vh 0;
+}
+#mainSkills li:nth-child(3) {
+    margin: 0 0 .2vh 0;
 }
 #logosContainer {
     background-color: yellowgreen;
     display: flex;
     flex-wrap: wrap;
-    width: 24.5vh; /*pre40 min38*/
-    justify-content: flex-end;
+    width: 100%; /*pre 24.5vh*/ /*pre40 min38*/
+    justify-content: flex-start;
     align-items: center;
+    padding-left: .55vh;
     
 }
 .logoSkill {
     background-color: forestgreen;
-    width: 7.3vh; /*ini 9vh*/
-    height: 7.3vh; /*ini 9vh*/
+    width: 7vh; /*ini 9vh*/
+    height: 7vh; /*ini 9vh*/
     max-width: 236px;
     max-height: 236px;
     background-size: contain;
     background-position: center;
     background-repeat: no-repeat;
-    margin-right: .2vh;
+    margin: 0 .1vh;
 }
 .logoSkillDbl {
     background-color: forestgreen;
-    width: 14.6vh; /*ini 18vh*/
-    height: 7.3vh; /*ini 9vh*/
+    width: 14vh; /*ini 18vh*/
+    height: 7vh; /*ini 9vh*/
     max-width: 472px;
     max-height: 236px;
     background-size: contain;
     background-position: center;
     background-repeat: no-repeat;
-    margin: 0 .4vh 0 .1vh;
+    margin: 0 .2vh 0 .2vh;
 }
 #Lhtml {
     background-image: url(../../img/jsk_htmlcss.webp);

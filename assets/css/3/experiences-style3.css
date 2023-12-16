@@ -7,7 +7,7 @@
     top: 50%;
     left: 50%;
     transform: translate(7.8vh, -6.4vh); /*pre 10vh, -8vh*/
-    width: 29.2vh; /*pre72*/ /*init74 min66*/
+    width: 29.3vh; /*pre72*/ /*init74 min66*/
     height: 46.9vh; /*pre47*/ /*ini48*/
     max-height: 46.9vh; /*pre47*/ /*ini48*/
     overflow-y: hidden;
@@ -27,9 +27,9 @@
 #hypnopompe {
     /* background-color: indigo; */
     width: 100%; /*pre34 ini36 min28*/
-    margin: 0 0 .5vh 0;
-    padding: 0 0 .3vh 0; /*ini 0 1.6vh .3vh 1.6vh*/
-    border-bottom: .3vh solid gray;
+    margin: 0 0 .3vh 0;
+    padding: 0 0 .2vh 0; /*ini 0 1.6vh .3vh 1.6vh*/
+    border-bottom: .2vh solid gray;
     list-style: none;
 }
 #hypnopompe div:first-child {
@@ -45,7 +45,7 @@
 }
 #hypnopompe :nth-child(2) {
     background-color: khaki;
-    /* padding-top: .5vh; */
+    padding-top: .2vh;
 }
 #hypnopompe li {
     background-color: orangered;
@@ -73,7 +73,7 @@
 }
 #protomed div:nth-child(2) {
     background-color: orange;
-    /* padding-top: 1.6vh; */
+    padding-top: .2vh;
 }
 #protomed div:last-child {
     background-color: tomato;

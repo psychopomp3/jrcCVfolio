@@ -4,7 +4,7 @@
 #name {
     background-color: rgba(0,128,128,0);
     /* width: inherit; */
-    width: 44vh; /*ini 164vh*/
+    width: 74.2vh; /*tablet min 44vh*/ /*ini 164vh*/
     height: 16vh; /*ini 18vh*/
     position: fixed;
     top: 0;
