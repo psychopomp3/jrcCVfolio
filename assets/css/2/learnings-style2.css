@@ -96,13 +96,13 @@
 }
 #learnings div:nth-child(4) div {
     background-image: url(../../img/jlng_demos.webp);
-    background-size: cover;
-    background-position: right center;
+    background-size: 88%;
+    background-position: left center;
     background-repeat: no-repeat;
-    width: 9vh;
+    width: 11.1vh;
     height: 4vh;
-    margin-left: 1vh;
-    float: right;
+    margin-right: 1vh;
+    float: left;
 }
 #learnings div:nth-child(5) {
     background-color: burlywood;
