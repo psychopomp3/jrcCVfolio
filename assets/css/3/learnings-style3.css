@@ -89,7 +89,7 @@
     /* height: 4vh; */ /*pre6vh*/
     height: fit-content;
     list-style: none;
-    text-align: right;
+    text-align: left;
     /* overflow-y: hidden; */
     margin-bottom: .3vh;
     border-bottom: .2vh solid gray;
@@ -97,12 +97,12 @@
 #learnings div:nth-child(4) div {
     background-image: url(../../img/jlng_demos.webp);
     background-size: cover;
-    background-position: right center;
+    background-position: left center;
     background-repeat: no-repeat;
-    width: 9vh;
+    width: 8.5vh;
     height: 4vh;
-    margin-left: .2vh;
-    float: right;
+    margin: .4vh .2vh 0 0;
+    float: left;
 }
 #learnings div:nth-child(5) {
     background-color: burlywood;
@@ -118,7 +118,7 @@
     background-size: contain;
     background-position: left center;
     background-repeat: no-repeat;
-    width: 8.2vh;
+    width: 8.5vh;
     height: 6vh;
     margin-right: .2vh;
     float: left;
