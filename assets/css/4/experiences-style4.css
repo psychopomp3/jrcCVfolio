@@ -13,7 +13,7 @@
     /* overflow-y: hidden; */
     display: flex;
     flex-direction: column; /*pre row*/
-    margin-left: 9vh;
+    margin-right: 9vh;
 }
 #E-glyphBar {
     top: 0;

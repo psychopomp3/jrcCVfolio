@@ -13,12 +13,12 @@
     /* max-height: 12.5vh; */ /*ini23*/
     color: rgba(198,0,0,.8);
     line-height: 2.4vh; /*ini 3.8vh*/
-    text-align: start;
+    text-align: end;
     margin-right: 9vh;
 }
 #C-glyphBar {
     bottom: 0;
-    right: 0;
+    left: 0;
     flex-direction: row;
 }
 #C-glyphBar svg {
@@ -45,16 +45,20 @@
     position: relative;
     transform: translateY(.3vh);
     margin: 0 .3vh 0 1vh;
+    z-index: 0;
 }
 #sit {
     background-image: url(../../img/mg_sit_c60000.svg);
 }
-#coordinates li span {
+/* #coordinates li span {
     background-color: goldenrod;
     font-family: Arial, Helvetica, sans-serif;
     font-weight: bold;
     font-size: 1.6vh;
     margin-right: .3vh;
+} */
+#courriel {
+    background-image: url(../../img/mg_at_c60000.svg);
 }
 #link {
     background-image: url(../../img/mg_link_c60000.svg);

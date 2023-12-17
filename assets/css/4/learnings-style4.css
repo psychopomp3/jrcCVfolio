@@ -17,7 +17,7 @@
     justify-content: flex-end;
     /* align-items: flex-end; */
     /* flex-wrap: wrap; */
-    margin-left: 9vh;
+    margin-right: 9vh;
 }
 /* #learnings div {
     padding: 1vh;
@@ -25,7 +25,7 @@
 #L-glyphBar {
     top: 0;
     left: 0;
-    flex-direction: row-reverse;
+    flex-direction: row;
     margin: 0;
 }
 #learnings svg {

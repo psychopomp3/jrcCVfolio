@@ -6,6 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>JRC:CV</title>
     <?php include('./assets/stylesList.html'); ?>
+    <script src="./assets/js/jquery-3.7.1.js"></script>
+    <script src="./assets/js/toggle.js" defer></script>
 </head>
 
 <body>

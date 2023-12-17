@@ -50,7 +50,7 @@ body {
     /* background-image: url(../../img/redzone.png); */
     background-size: 80vh; /*ini contain*/
     background-attachment: local;
-    background-position: top 0 right -150px; /*top 18vh left -333px*/
+    background-position: top 2vh right -150px; /*top 18vh left -333px*/
     background-repeat: no-repeat;
     display: flex;
     flex-direction: column;
@@ -74,6 +74,7 @@ section {
     color: white;
     position: absolute;
     display: flex;
+    z-index: 2;
 }
 
 .sectionTitle h2 {
@@ -87,7 +88,6 @@ section {
     vertical-align: middle;
     padding: 1vh;
     margin: auto 0;
-    z-index: 2;
 }
 
 .glyph {
