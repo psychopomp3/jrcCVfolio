@@ -3,16 +3,17 @@
 /* ---------------------------------------------------------------------------------------- */
 #experiences {
     /* background-color: rgba(255,69,0,.5); */
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(7.8vh, -6.4vh); /*pre 10vh, -8vh*/
-    width: 29.3vh; /*pre72*/ /*init74 min66*/
-    height: 46.9vh; /*pre47*/ /*ini48*/
-    max-height: 46.9vh; /*pre47*/ /*ini48*/
-    overflow-y: hidden;
+    position: relative; /* absolute */
+    /* top: 50%; */
+    /* left: 50%; */
+    /* transform: translate(7.8vh, -6.4vh); */ /*pre 10vh, -8vh*/
+    width: 35vh; /*pre72*/ /*init74 min66*/
+    height: fit-content; /* 46.9vh */ /*pre47*/ /*ini48*/
+    /* max-height: 46.9vh; */ /*pre47*/ /*ini48*/
+    /* overflow-y: hidden; */
     display: flex;
     flex-direction: column; /*pre row*/
+    margin-left: 9vh;
 }
 #E-glyphBar {
     top: 0;
@@ -28,14 +29,14 @@
     /* background-color: indigo; */
     width: 100%; /*pre34 ini36 min28*/
     margin: 0 0 .3vh 0;
-    padding: 0 0 .2vh 0; /*ini 0 1.6vh .3vh 1.6vh*/
-    border-bottom: .2vh solid gray;
+    padding: 0 0 .3vh 0; /*ini 0 1.6vh .3vh 1.6vh*/
+    border-bottom: .3vh solid gray;
     list-style: none;
 }
 #hypnopompe div:first-child {
     background-color: palevioletred;
     width: 100%;
-    height: 5.6vh; /*ini 9vh*/
+    height: 7.8vh; /*ini 9vh*/
     background-image: url(../../img/jxp_H7-Text_404040_h220px.webp);
     background-size: contain;
     background-position: 65% center;
@@ -60,7 +61,7 @@
 #protomed div:first-child {
     background-color: mediumvioletred;
     width: 100%;
-    height: 3.4vh; /*ini 6vh*/
+    height: 5.2vh; /*ini 6vh*/
     background-image: url(../../img/jxp_ptm_h120px.webp);
     background-size: contain;
     background-position: 70% center;

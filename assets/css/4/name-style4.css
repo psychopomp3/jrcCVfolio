@@ -2,21 +2,28 @@
 /* NAME section                                                                             */
 /* ---------------------------------------------------------------------------------------- */
 #name {
-    background-color: rgba(0,128,128,0);
+    /* background-color: rgba(0,128,128,.2); */
     /* width: inherit; */
-    width: 74.2vh; /*tablet min 44vh*/ /*ini 164vh*/
-    height: 16vh; /*ini 18vh*/
+    width: 44vh; /*90vw*/ /*pre 74.2vh*/ /*tablet min 44vh*/ /*ini 164vh*/
+    min-width: 44vh;
+    height: 18vh; /*ini 18vh*/
     position: fixed;
     top: 0;
-    left: 50%;
-    transform: translate(-50%, 0);
+    /* transform: translate(-50%, 0); */
+    background-image: url(../../img/midgraydeg.svg);
+    background-size:  cover;
+    background-position: top;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
     display: flex;
     flex-direction: column;
-    justify-content: flex-end;
+    justify-content: center;
+    align-items: center;
     text-align: center;
     vertical-align: bottom;
-    margin: 0;
+    margin: 0 auto;
     padding: 0;
+    z-index: 4;
 }
 #name :nth-child(1) {
     /* background-color: lawngreen; */
@@ -59,7 +66,7 @@ h1 {
 }
 #name :nth-child(3) {
     /* background-color: rgba(128,128,128,.4); */
-    background-color: rgba(255,255,255,.5);
+    background-color: rgba(255,255,255,.4);
     height: fit-content;
     padding: 1vh 0;
 }

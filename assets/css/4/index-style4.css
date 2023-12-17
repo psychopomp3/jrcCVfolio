@@ -5,18 +5,22 @@
     margin: 0;
     padding: 0;
     /* color: white; */
-    background-color: rgba(0,0,0,0);
+    background-color: transparent;
     box-sizing: border-box;
     font-family: 'Texte', Calibri, Arial, Helvetica, sans-serif;
-    font-size: 1.3vh;
+    font-size: 1.7vh;
 }
 
 body {
     /* background-color: rgb(32, 32, 30); */
     /* background-color: rgb(128, 128, 128); */
-    background-image: url(../../img/midgraydeg.svg);
+    background-image: /* url(../../img/redzone.png), */
+                      url(../../img/midgraydeg.svg);
     background-size: cover;
-    background-position: center;
+    background-position: /* left -150px top 18vh, */
+                         center;                   
+    background-attachment: /* fixed, */
+                           fixed;
     background-repeat: no-repeat;
     margin: 0;
     padding: 0;
@@ -29,25 +33,28 @@ body {
     max-height: 100vh;
     /* overflow: hidden; */
     display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
 }
 
 #root {
-    width: 84vh; /*ini 82vh*/
-    height: 84vh; /*ini 82vh*/
+    width: 75vh; /*100vw*/
+    height: fit-content; /*pre 84vh*/ /*ini 82vh*/
     /*     height: fit-content;
     min-height: 50%; */
-    margin: 16vh auto 0 auto; /*ini 18vh*/
-    background-color: rgba(128,0,0,0);;
-    /* background-image: url(../../img/bg-psd_wbp.webp); */
+    margin-top: 18vh; /*ini 18vh*/
+    /* background-color: rgba(128,0,0,.5); */
+    background-image: url(../../img/bg-psd_wbp.webp);
     /* background-image: url(../../img/whot.png); */
-    background-image: url(../../img/redzone.png);
-    background-size: 74vh; /*ini contain*/
-    background-position: -10vw center; /*ini center*/
+    /* background-image: url(../../img/redzone.png); */
+    background-size: 80vh; /*ini contain*/
+    background-attachment: local;
+    background-position: top 0 right -150px; /*top 18vh left -333px*/
     background-repeat: no-repeat;
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
     position: relative;
     /* border-radius: 10px; */
     /* box-shadow: 0px 2px 8px -0px #000; */
@@ -58,6 +65,7 @@ section {
     z-index: 1;
     /* background-color: rgba(128,128,128,.4); */
     background-color: rgba(255, 255, 255, .4);
+    margin-top: 2vh;
     padding: 1.3vh;
 }
 
@@ -84,8 +92,8 @@ section {
 
 .glyph {
     background-color: rgba(198,0,0,1);
-    width: 7vh; /*init 9vh*/
-    height: 7vh; /*init 9vh*/
+    width: 8.8vh; /*init 9vh*/
+    height: 8.8vh; /*init 9vh*/
     display: flex;
     z-index: 2;
 }
@@ -104,7 +112,7 @@ h3 {
     /* color: orangered; */
     font-family: 'Titres';
     font-weight: normal;
-    font-size: 1.1vh; /*ini 1.5vh*/
+    font-size: 1.5vh; /*ini 1.5vh*/
     letter-spacing: .2vh;
     text-transform: uppercase;
     margin: 0 0 .2vh 0;
