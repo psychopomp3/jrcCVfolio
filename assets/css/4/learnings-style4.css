@@ -34,11 +34,12 @@
     height: 75%;
 }
 
-.LNGbloc  {
-    padding-bottom: .3vh;
+.LNGbloc {
+    padding: 0 0 .3vh 1.2vh; /*ini 0 1vh 0 1.5vh*/
 }
 .LNGbloc div {
     background-color: darkcyan;
+    margin-right: 1.2vh;
 }
 
 #learnings div:nth-child(2) {
@@ -49,7 +50,6 @@
     /* flex-direction: column; */
     /* justify-content: flex-end; */
     margin-bottom: .3vh;
-    padding-left: .6vh; /*ini 0 1vh 0 1.5vh*/
     border-bottom: .3vh solid gray;
     text-align: left;
 }
@@ -60,7 +60,7 @@
     background-repeat: no-repeat;
     width: 100%;
     height: 7.8vh; /*ini 9vh*/
-    margin-left: .3vh;
+    /* margin-left: .3vh; */
     float: right;
 }
 #learnings div:nth-child(3) {
@@ -81,8 +81,8 @@
     background-repeat: no-repeat;
     width: 100%;
     height: 5.6vh;
-    margin-right: .2vh;
-    float: left;
+    /* margin-right: .2vh; */
+    float: right;
 }
 #learnings div:nth-child(4) {
     background-color: violet;
@@ -101,7 +101,7 @@
     background-repeat: no-repeat;
     width: 100%;
     height: 6vh;
-    margin-left: .2vh;
+    /* margin-left: .2vh; */
     float: right;
 }
 #learnings div:nth-child(5) {
@@ -121,6 +121,6 @@
     background-repeat: no-repeat;
     width: 100%;
     height: 6vh;
-    margin-right: .2vh;
-    float: left;
+    /* margin-right: .2vh; */
+    float: right;
 }
