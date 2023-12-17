@@ -43,6 +43,7 @@
     position: relative;
     transform: translateY(.3vh);
     margin: 0 .3vh 0 1vh;
+    z-index: 0;
 }
 #sit {
     background-image: url(../../img/mg_sit_c60000.svg);

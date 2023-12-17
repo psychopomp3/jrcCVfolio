@@ -66,6 +66,7 @@ section {
     color: white;
     position: absolute;
     display: flex;
+    z-index: 2;
 }
 
 .sectionTitle h2 {
@@ -79,7 +80,6 @@ section {
     vertical-align: middle;
     padding: 1vh;
     margin: auto 0;
-    z-index: 2;
 }
 
 .glyph {
