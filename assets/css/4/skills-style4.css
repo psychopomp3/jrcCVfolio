@@ -6,7 +6,7 @@
     /* top: 1.5vh; */
     /* left: 32%; */
     /* transform: translateX(20vh); */ /*range -3.6vw à 6vw*/ /*ini -6vh, 1vh*/
-    width: 35vh; /*pre 76vh*/
+    /* width: 35vh; */ /*pre 76vh*/
     height: fit-content; /* 41.2vh */ /*pre 40vh*/
     /* max-height: 41.2vh;*/ /* pre 40vh */
     /* overflow-y: hidden; */
@@ -14,7 +14,7 @@
     /* flex-direction: row-reverse; */
     /* justify-content: flex-start; */
     /* align-items: end; */
-    margin-right: 9vh;
+    /* margin-right: 9vh; */
 }
 #mainSkills {
     background-color: slateblue;

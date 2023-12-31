@@ -8,13 +8,13 @@
     /* bottom: 50%; */
     /* left: 50%; */
     /* transform: translate(7.8vh, -28vh); */ /*pre (10vh, -17vh)*/
-    width: 35vh; /*tablet min 23.7vh*/ /*pre31vh*/ /*ini33 min31*/
+    /* width: 35vh; */ /*tablet min 23.7vh*/ /*pre31vh*/ /*ini33 min31*/
     height: fit-content; /* 12.5vh */ /*pre22vh*/ /*ini23*/
     /* max-height: 12.5vh; */ /*ini23*/
     color: rgba(198,0,0,.8);
     line-height: 2.4vh; /*ini 3.8vh*/
     text-align: end;
-    margin-right: 9vh;
+    /* margin-right: 9vh; */
 }
 #C-glyphBar {
     bottom: 0;

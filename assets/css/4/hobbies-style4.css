@@ -7,14 +7,14 @@
 /*     bottom: 50%;
     left: 50%;
     transform: translate(7.8vh, -13.5vh); */ /* ini 43vh, -17vh */
-    width: 35vh; /*tablet min 23.7vh*/ /*ini 39vh*/
+    /* width: 35vh; */ /*tablet min 23.7vh*/ /*ini 39vh*/
     height: fit-content; /* 13vh */ /*pre 22*/ /*ini 23*/
     /* max-height: 13vh; */ /* pre 22 */ /*ini 23*/
     /* display: none; */ /*flex*/
     justify-content: flex-end;
     align-items: center;
     overflow: hidden;
-    margin: 2vh 9vh 2vh 0;
+    margin-bottom: 2vh;
 }
 #H-glyphBar {
     top: 0;

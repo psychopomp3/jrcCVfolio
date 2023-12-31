@@ -7,7 +7,7 @@
 /*     top: 50%;
     right: 50%; */
     /* transform: translate(-4.6vh, 8.7vh); */ /*init -6vh, 11vh*/
-    width: 35vh; /*ini 76*/
+    /* width: 35vh; */ /*ini 76*/
     height: fit-content; /* 31.9vh */ /*ini 28*/
     /* max-height: 31.9vh; */ /*ini 28*/
     /* overflow-y: hidden; */
@@ -17,7 +17,7 @@
     justify-content: flex-end;
     /* align-items: flex-end; */
     /* flex-wrap: wrap; */
-    margin-right: 9vh;
+    /* margin-right: 9vh; */
 }
 /* #learnings div {
     padding: 1vh;

@@ -7,13 +7,13 @@
     /* top: 50%; */
     /* left: 50%; */
     /* transform: translate(7.8vh, -6.4vh); */ /*pre 10vh, -8vh*/
-    width: 35vh; /*pre72*/ /*init74 min66*/
+    /* width: 35vh; */ /*pre72*/ /*init74 min66*/
     height: fit-content; /* 46.9vh */ /*pre47*/ /*ini48*/
     /* max-height: 46.9vh; */ /*pre47*/ /*ini48*/
     /* overflow-y: hidden; */
     display: flex;
     flex-direction: column; /*pre row*/
-    margin-right: 9vh;
+    /* margin-right: 9vh; */
 }
 #E-glyphBar {
     top: 0;

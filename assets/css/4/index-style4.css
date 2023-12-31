@@ -14,14 +14,14 @@
 body {
     /* background-color: rgb(32, 32, 30); */
     /* background-color: rgb(128, 128, 128); */
-    background-image: /* url(../../img/redzone.png), */
+    background-image: /* url(../../img/bg-psd_wbp.webp),  */
                       url(../../img/midgraydeg.svg);
-    background-size: cover;
+    background-size: /* 80vh, */ cover;
     background-position: /* left -150px top 18vh, */
+                        /* top 18vh right -30vh, */
                          center;                   
-    background-attachment: /* fixed, */
-                           fixed;
-    background-repeat: no-repeat;
+    background-attachment: /* fixed, */ fixed;
+    background-repeat: /* no-repeat, */ no-repeat;
     margin: 0;
     padding: 0;
 /*     font-family: "Bitstream Vera Sans", Verdana, Arial, sans-serif;
@@ -39,7 +39,7 @@ body {
 }
 
 #root {
-    width: 75vh; /*100vw*/
+    width: 100%; /*100vw*/
     height: fit-content; /*pre 84vh*/ /*ini 82vh*/
     /*     height: fit-content;
     min-height: 50%; */
@@ -49,8 +49,8 @@ body {
     /* background-image: url(../../img/whot.png); */
     /* background-image: url(../../img/redzone.png); */
     background-size: 80vh; /*ini contain*/
-    background-attachment: local;
-    background-position: top 2vh right -150px; /*top 18vh left -333px*/
+    background-attachment: fixed; /* local; */
+    background-position: top 18vh right -30vh; /*top 18vh left -333px*/
     background-repeat: no-repeat;
     display: flex;
     flex-direction: column;
@@ -63,9 +63,11 @@ body {
 section {
     /* border: 2px solid darkgray; */
     z-index: 0;
+    width: 35vh;
     /* background-color: rgba(128,128,128,.4); */
     background-color: rgba(255, 255, 255, .4);
     margin-top: 2vh;
+    margin-right: 9vh;
     padding: 1.3vh;
 }
 
