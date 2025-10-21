@@ -2,23 +2,55 @@
 <html lang="fr">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=, initial-scale=1.0">
-    <title>JRC:CV</title>
-    <!-- fonts : -->
-    <link rel="preload" href="./assets/font/jrcv23_prenom.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="./assets/font/jrcv23_nom2.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="./assets/font/jrcv23_texte.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="./assets/font/jrcv23_titres.woff2" as="font" type="font/woff2" crossorigin>
-    <!-- css : -->
-    <link rel="stylesheet" href="./assets/font/font-style.css">
-    <link rel="stylesheet" href="./assets/css/index-style.css">
-    <link rel="stylesheet" href="./assets/css/name-style.css">
-    <link rel="stylesheet" href="./assets/css/coordinates-style.css">
-    <link rel="stylesheet" href="./assets/css/skills-style.css">
-    <link rel="stylesheet" href="./assets/css/learnings-style.css">
-    <link rel="stylesheet" href="./assets/css/experiences-style.css">
-    <link rel="stylesheet" href="./assets/css/hobbies-style.css">
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=, initial-scale=1.0">
+	<title>JRC:CV</title>
+	<!-- fonts : -->
+	<link rel="preload" href="./assets/font/jrcv23_prenom.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="preload" href="./assets/font/jrcv23_nom2.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="preload" href="./assets/font/jrcv23_texte.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="preload" href="./assets/font/jrcv23_titres.woff2" as="font" type="font/woff2" crossorigin>
+
+	<link rel="stylesheet" href="./assets/font/font-style.css">
+
+	<!-- css (by media queries) : -->
+	<!-- 1 desktop / beyond width: 168vh -->
+	<link rel="stylesheet" media="screen and (min-width: 168vh)" href="./assets/css/1/index-style1.css" />
+	<link rel="stylesheet" media="screen and (min-width: 168vh)" href="./assets/css/1/name-style1.css">
+	<link rel="stylesheet" media="screen and (min-width: 168vh)" href="./assets/css/1/coordinates-style1.css">
+	<link rel="stylesheet" media="screen and (min-width: 168vh)" href="./assets/css/1/skills-style1.css">
+	<link rel="stylesheet" media="screen and (min-width: 168vh)" href="./assets/css/1/learnings-style1.css">
+	<link rel="stylesheet" media="screen and (min-width: 168vh)" href="./assets/css/1/experiences-style1.css">
+	<link rel="stylesheet" media="screen and (min-width: 168vh)" href="./assets/css/1/hobbies-style1.css">
+	<link rel="stylesheet" media="screen and (min-width: 168vh)" href="./assets/css/1/about-style1.css">
+	<link rel="stylesheet" media="screen and (min-width: 168vh)" href="./assets/css/1/projects-style1.css">
+
+	<!-- 2 laptop / between width: 103vh & 168vh -->
+	<link rel="stylesheet" media="screen and (min-width: 103vh) and (max-width: 168vh)" href="./assets/css/2/index-style2.css" />
+	<link rel="stylesheet" media="screen and (min-width: 103vh) and (max-width: 168vh)" href="./assets/css/2/name-style2.css">
+	<link rel="stylesheet" media="screen and (min-width: 103vh) and (max-width: 168vh)" href="./assets/css/2/coordinates-style2.css">
+	<link rel="stylesheet" media="screen and (min-width: 103vh) and (max-width: 168vh)" href="./assets/css/2/skills-style2.css">
+	<link rel="stylesheet" media="screen and (min-width: 103vh) and (max-width: 168vh)" href="./assets/css/2/learnings-style2.css">
+	<link rel="stylesheet" media="screen and (min-width: 103vh) and (max-width: 168vh)" href="./assets/css/2/experiences-style2.css">
+	<link rel="stylesheet" media="screen and (min-width: 103vh) and (max-width: 168vh)" href="./assets/css/2/hobbies-style2.css">
+
+	<!-- 3 tablet / between width: 75vh & 103vh -->
+	<link rel="stylesheet" media="screen and (min-width: 75vh) and (max-width: 103vh)" href="./assets/css/3/index-style3.css" />
+	<link rel="stylesheet" media="screen and (min-width: 75vh) and (max-width: 103vh)" href="./assets/css/3/name-style3.css">
+	<link rel="stylesheet" media="screen and (min-width: 75vh) and (max-width: 103vh)" href="./assets/css/3/coordinates-style3.css">
+	<link rel="stylesheet" media="screen and (min-width: 75vh) and (max-width: 103vh)" href="./assets/css/3/skills-style3.css">
+	<link rel="stylesheet" media="screen and (min-width: 75vh) and (max-width: 103vh)" href="./assets/css/3/learnings-style3.css">
+	<link rel="stylesheet" media="screen and (min-width: 75vh) and (max-width: 103vh)" href="./assets/css/3/experiences-style3.css">
+	<link rel="stylesheet" media="screen and (min-width: 75vh) and (max-width: 103vh)" href="./assets/css/3/hobbies-style3.css">
+
+	<!-- 4 phone / between width: 0vh & 75vh -->
+	<link rel="stylesheet" media="screen and (min-width: 0vh) and (max-width: 75vh)" href="./assets/css/4/index-style4.css" />
+	<link rel="stylesheet" media="screen and (min-width: 0vh) and (max-width: 75vh)" href="./assets/css/4/name-style4.css">
+	<link rel="stylesheet" media="screen and (min-width: 0vh) and (max-width: 75vh)" href="./assets/css/4/coordinates-style4.css">
+	<link rel="stylesheet" media="screen and (min-width: 0vh) and (max-width: 75vh)" href="./assets/css/4/skills-style4.css">
+	<link rel="stylesheet" media="screen and (min-width: 0vh) and (max-width: 75vh)" href="./assets/css/4/learnings-style4.css">
+	<link rel="stylesheet" media="screen and (min-width: 0vh) and (max-width: 75vh)" href="./assets/css/4/experiences-style4.css">
+	<link rel="stylesheet" media="screen and (min-width: 0vh) and (max-width: 75vh)" href="./assets/css/4/hobbies-style4.css">
 </head>
 
 <body>
@@ -27,34 +59,164 @@
 <!------------------------------------------------------------------------------>
 <!-- Section NAME -------------------------------------------------------------->
 <!------------------------------------------------------------------------------>
-test yo
+		<section id="name">
+			<div>
+				<p id="prenom">Joachim</p>
+				<p id="nom">Ramos-Clamote</p>
+			</div>
+			<h1>Développeur Web Full Stack</h1>
+			<h3>en recherche de stage pour valider une formation "Concepteur de Systèmes d'Informations"</h3>
+		</section>
 
 <!------------------------------------------------------------------------------>
 <!-- Section COORDINATES ------------------------------------------------------->
 <!------------------------------------------------------------------------------>
-
+		<section id="coordinates">
+			<div id="C-glyphBar" class="sectionTitle">
+				<div class="glyph"><svg></svg></div>
+				<h2>Coordonnées</h2>
+			</div>
+			<ul>
+				<li>
+					<svg id="sit"></svg>
+					hypnopompe.portfoliobox.net
+				</li>
+				<li>
+					<svg id="courriel"></svg>
+					xxx@xxxmail.com
+				</li>
+				<li class="li-inline">
+					<svg id="link"></svg>
+					joracle
+				</li>
+				<li class="li-inline">
+					<svg id="inst"></svg>
+					hypnopompe
+				</li>
+				<li>
+					<svg id="num"></svg>
+					xx xx xx xx xx
+				</li>
+			</ul>
+		</section>
 
 <!------------------------------------------------------------------------------>
 <!-- Section SKILLS ------------------------------------------------------------>
 <!------------------------------------------------------------------------------>
-
+		<section id="skills">
+			<div id="S-glyphBar" class="sectionTitle">
+				<div class="glyph"><svg></svg></div>
+				<h2>Compétences</h2>
+			</div>
+			<ul id="mainSkills">
+				<li><h3>Conception de site web de la maquette à la gestion de base de données</h3></li>
+				<li><h3>Développement d'application web, mobile et logicielle</h3></li>
+				<li><h3>Administration de systèmes et réseaux informatiques</h3></li>
+			</ul>
+			<div id="logosContainer">
+				<div class="logoSkill" id="Lhtml"></div>
+				<div class="logoSkill" id="Ljs"></div>
+				<div class="logoSkill" id="Lnodereact"></div>
+				<div class="logoSkill" id="Lgit"></div>        
+				<div class="logoSkill" id="Lphp"></div>
+				<div class="logoSkill" id="Lsql"></div>
+				<div class="logoSkill" id="Lsymf"></div>
+				<div class="logoSkill" id="Ldockware"></div>
+				<div class="logoSkill" id="Lpens"></div>
+				<div class="logoSkillDbl" id="Ladobe"></div>
+				<div class="logoSkill" id="Lsolidw"></div>
+				<div class="logoSkill" id="Lenglish"></div>        
+				<div class="logoSkillDbl" id="Lwin"></div>
+			</div>
+		</section>
 
 <!------------------------------------------------------------------------------>
 <!-- Section LEARNINGS --------------------------------------------------------->
 <!------------------------------------------------------------------------------>
-
+		<section id="learnings">
+			<div id="L-glyphBar" class="sectionTitle">
+				<div class="glyph"><svg></svg></div>
+				<h2>Formations</h2>
+			</div>
+			<div class="LNGbloc">
+				<div></div>
+				<h3>Formation Ceppic (2023-2024)</h3>
+				<li>concepteur développeur de systèmes d'informations <br/>
+					(titre RNCP niveau 6, bac+3, bachelor CSI)</li>
+				<li>3 axes métiers : 'développement web', 'développement logiciel', 
+					'systèmes et réseaux'</li>
+			</div>
+			<div class="LNGbloc">
+				<div></div>
+				<h3>Mooc OpenClassRooms (2016)</h3>
+				<li>HTML & CSS , puis  PHP & MySQL</li>
+			</div>
+			<div class="LNGbloc">
+				<div></div>
+				<h3>Formation courte Demos (2012)</h3>
+				<li>chaine graphique et prépresse</li>
+			</div>
+			<div class="LNGbloc">
+				<div></div>
+				<h3>Diplôme d'ingénieur mécanique - Centrale Méditerranée (2003)</h3>
+				<li>spécialité "mécanique des structures"</li>
+			</div>
+		</section>
 
 <!------------------------------------------------------------------------------>
 <!-- Section EXPERIENCES ------------------------------------------------------->
 <!------------------------------------------------------------------------------>
-
+		<section id="experiences">
+			<div id="E-glyphBar" class="sectionTitle">
+				<div class="glyph"><svg></svg></div>
+				<h2>Expériences</h2>
+			</div>
+			<div id="hypnopompe">
+				<div></div>
+				<h3>Illustrateur indépendant (2009-présent)</h3>
+				<li>dont illustration médicale et technique, planches anatomiques, 
+					dessins de brevets et de recherche, de présentations, de rapports 
+					et d'articles scientifiques.</li>
+				<li>couverture de journal, décor de théâtre (2006)</li>
+			</div>
+			<div id="protomed">
+				<div></div>
+				<div>
+					<h3>Ingénieur R&D (2003-08)</h3>
+					<li>conception de dispositifs médicaux et instruments de chirurgie</li>
+					<li>gestion de projets en recherche et développement</li>
+					<li>inventivité et propriété intellectuelle (4 brevets)</li>
+					<li>CAO, design et ergonomie</li>
+					<li>prototypage et mise en place d'essais</li>
+					<li>système qualité</li>
+				</div>
+				<div>
+					<h3>Illustrateur Graphiste (2004-08)</h3>
+					<li>illustrations techniques, dessins de brevets, logos, 
+					cartes de visites, plaquettes, photographies, retouches, montage vidéo</li>
+				</div>
+			</div>
+		</section>
 
 <!------------------------------------------------------------------------------>
 <!-- Section HOBBIES ----------------------------------------------------------->
 <!------------------------------------------------------------------------------>
+		<section id="hobbies">
+			<div id="H-glyphBar" class="sectionTitle">
+				<div class="glyph"><svg></svg></div>
+				<h2>Intérêts</h2>
+			</div>
+			<div id="hobbiesIconsContainer">
+				<div class="iconHobby"></div>
+				<div class="iconHobby"></div>
+				<div class="iconHobby"></div>
+				<div class="iconHobby"></div>
+				<div class="iconHobby"></div>
+				<div class="iconHobby"></div>
+				<div class="iconHobby"></div>
+			</div>
+		</section>
 
-
-<!------------------------------------------------------------------------------>
 
     </div>
 </body>
