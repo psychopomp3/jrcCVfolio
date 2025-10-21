@@ -38,8 +38,8 @@ body {
     min-height: 50%; */
     margin: 18vh auto 0 auto; /*16*/
     background-color: rgba(128,0,0,0);;
-    background-image: url(../../img/bg-psd_wbp.webp);
-    /* background-image: url(../../img/whot.png); */
+    /*background-image: url(../../img/bg-psd_wbp.webp);*/
+    background-image: url(../../img/whot.png);
     /* background-image: url(../../img/redzone.png); */
     background-size: contain;
     background-position: center;

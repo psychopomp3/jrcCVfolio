@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>JRC:CV</title>
-    <?php include('./assets/stylesList.html'); ?>
+    <?php include('./assets/indexStylesList.html'); ?>
 </head>
 
 <body>
