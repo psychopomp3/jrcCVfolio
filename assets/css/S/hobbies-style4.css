@@ -7,12 +7,14 @@
     overflow: hidden;
     margin-bottom: 2vh;
 }
+
 #H-glyphBar {
     top: 0;
     left: 0;
     flex-direction: row;
 }
-#hobbies a {
+
+#H-glyphBar a {
     background-image: url(../../img/icons/heart.svg);
 }
 

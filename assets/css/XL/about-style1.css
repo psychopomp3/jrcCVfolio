@@ -45,8 +45,10 @@
 }
 
 #about > a:last-child {
-	height: 11.6vh;
-	width: 11.6vh;
+	/*moz height: 11.6vh;
+	width: 11.6vh;*/
+	height: 9.6vh;
+	width: 9.6vh;
 	display: flex;
 	justify-content: center;
 	align-items: center;

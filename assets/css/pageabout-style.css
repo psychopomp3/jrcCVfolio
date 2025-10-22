@@ -30,8 +30,8 @@ body {
 	align-items: center;
 }
 
-#fuck {
-	background: yellowgreen;
+#me {
+	/* background: yellowgreen; */
 	width: 30vw;
 	height: fit-content;
 	padding: 5vw;

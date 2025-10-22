@@ -15,6 +15,7 @@
     /* justify-content: flex-start; */
     /* align-items: end; */
 }
+
 #mainSkills {
     /* background-color: slateblue; */
     text-align: end;
@@ -29,6 +30,10 @@
 #mainSkills li:nth-child(3) {
     margin: 0 0 .2vh 0;
 }
+#mainSkills li:last-child {
+    display: none;
+}
+
 #logosContainer {
     /* background-color: yellowgreen; */
     display: flex;
@@ -39,6 +44,7 @@
     padding-left: .55vh;
     
 }
+
 .logoSkill {
     /* background-color: forestgreen; */
     width: 7vh; /*ini 9vh*/
@@ -61,6 +67,7 @@
     background-repeat: no-repeat;
     margin: 0 .2vh 0 .2vh;
 }
+
 #Lhtml {
     background-image: url(../../img/logos_sk/jsk_htmlcss.webp);
 }

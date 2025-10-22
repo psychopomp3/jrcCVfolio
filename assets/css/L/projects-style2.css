@@ -43,8 +43,10 @@
 }
 
 #projects > a:last-child {
-	height: 9.6vh;
-	width: 9.6vh;
+	/*moz height: 9.6vh;
+	width: 9.6vh;*/
+	height: 8vh;
+	width: 8vh;
 	display: flex;
 	justify-content: center;
 	align-items: center;

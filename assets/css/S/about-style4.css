@@ -12,10 +12,10 @@
     height: fit-content; /* 12.5vh */ /*pre22vh*/ /*ini23*/
     /* max-height: 12.5vh; */ /*ini23*/
     /* color: rgba(198,0,0,.8); */
-    line-height: 2.4vh; /*ini 3.8vh*/
+    /* line-height: 2.4vh; ini 3.8vh */
     /* text-align: end; */
     /* margin-right: 9vh; */
-	    display: flex;
+	display: flex;
     justify-content: end;
     align-items: center;
     overflow: hidden;

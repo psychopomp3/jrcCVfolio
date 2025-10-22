@@ -2,10 +2,11 @@
 /* COORDINATES section                                                                      */
 /* ---------------------------------------------------------------------------------------- */
 #coordinates {
-    color: rgba(198,0,0,.8);
+    color: rgba(198,0,0,1);
     line-height: 2.4vh;
     text-align: end;
 }
+
 #C-glyphBar {
     bottom: 0;
     left: 0;
@@ -34,10 +35,10 @@
     margin: 0 .3vh 0 1vh;
     z-index: 1;
 }
+
 #sit {
     background-image: url(../../img/icons/mg_sit_c60000.svg);
 }
-
 #courriel {
     background-image: url(../../img/icons/mg_at_c60000.svg);
 }
