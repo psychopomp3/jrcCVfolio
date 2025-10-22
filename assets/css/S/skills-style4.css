@@ -1,0 +1,95 @@
+/* ---------------------------------------------------------------------------------------- */
+/* SKILLS section                                                                           */
+/* ---------------------------------------------------------------------------------------- */
+
+#mainSkills {
+    text-align: start;
+    list-style: none;
+    width: 100%;
+    float: left;
+}
+#mainSkills li {
+    margin: 0 0 1vh 0;
+}
+#mainSkills li:nth-child(3) {
+    margin: 0 0 .2vh 0;
+}
+#logosContainer {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    width: 100%;
+    justify-content: flex-end;
+    align-items: center;
+    padding: .5vh .55vh 0 0;
+    
+}
+.logoSkill {
+    width: 7.6vh;
+    height: 7.6vh;
+    max-width: 236px;
+    max-height: 236px;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: .15vh;
+}
+.logoSkillDbl {
+    width: 15.2vh;
+    height: 7.6vh;
+    max-width: 472px;
+    max-height: 236px;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: .15vh .3vh .15vh .3vh;
+}
+#Lhtml {
+    background-image: url(../../img/logos_sk/jsk_htmlcss.webp);
+}
+#Ljs {
+    background-image: url(../../img/logos_sk/jsk_js.webp);
+}
+#Lnodereact {
+    background-image: url(../../img/logos_sk/jsk_nodereact.webp);
+}
+#Lgit {
+    background-image: url(../../img/logos_sk/jsk_git.webp);
+}
+#Lphp {
+    background-image: url(../../img/logos_sk/jsk_php.webp);
+}
+#Lsql {
+    background-image: url(../../img/logos_sk/jsk_mysql.webp);
+}
+#Lsymf {
+    background-image: url(../../img/logos_sk/jsk_symf.webp);
+}
+#Ldockware {
+    background-image: url(../../img/logos_sk/jsk_dockware.webp);
+}
+#Lpens {
+    background-image: url(../../img/logos_sk/jsk_drawing.webp);
+}
+#Ladobe {
+    background-image: url(../../img/logos_sk/jsk_adobe.webp);
+}
+
+#Lsolidw {
+    background-image: url(../../img/logos_sk/jsk_solidw.webp);
+}
+#Lenglish {
+    background-image: url(../../img/logos_sk/jsk_english.webp);
+}
+#Lwin {
+    background-image: url(../../img/logos_sk/jsk_windows.webp);
+}
+
+#S-glyphBar {
+    bottom: 0;
+    left: 0;
+    flex-direction: row;
+}
+#skills a {
+    background-image: url(../../img/icons/thumbs-up.svg);
+}

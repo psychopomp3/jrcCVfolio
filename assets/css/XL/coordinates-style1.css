@@ -1,0 +1,77 @@
+/* ---------------------------------------------------------------------------------------- */
+/* COORDINATES section                                                                      */
+/* ---------------------------------------------------------------------------------------- */
+#coordinates {
+    /* background-color: rgba(0,255,0,.5); */
+    position: absolute;
+    bottom: 50%;
+    left: 50%;
+    transform: translate(10vh, -17vh);
+    width: 31vh; /*ini33 min31*/
+    height: 22vh; /*ini23*/
+    max-height: 22vh; /*ini23*/
+    color: rgba(198,0,0,.8);
+    line-height: 3.8vh;
+}
+#C-glyphBar {
+    bottom: 0;
+    left: 0;
+    flex-direction: row;
+}
+#C-glyphBar a {
+    background-image: url(../../img/icons/user.svg);
+}
+#C-glyphBar a:hover:after,
+#C-glyphBar a:focus:after {
+    right: -3vh;
+	transform: translate(100%, -50%);
+}
+#C-glyphBar a:hover:before,
+#C-glyphBar a:focus:before {
+    content: "◀";
+	right: -3vh;
+}
+
+#coordinates ul li {
+    list-style: none;
+    text-align: end;
+}
+
+#coordinates li a {
+    color: rgba(198,0,0,1);
+}
+
+#coordinates li svg {
+    width: 2.2vh;
+    height: 2.2vh;
+    /* background-color: yellow; */
+    /* background-image: url(../../img/heart-mod.svg); */
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    transform: translateY(.4vh);
+    margin-right: .4vh;
+    z-index: 0;
+}
+#sit {
+    background-image: url(../../img/icons/mg_sit_c60000.svg);
+}
+/* #coordinates li span {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 2.2vh;
+    margin-right: .8vh;
+} */
+#courriel {
+    background-image: url(../../img/icons/mg_at_c60000.svg);
+}
+#link {
+    background-image: url(../../img/icons/mg_link_c60000.svg);
+}
+#inst {
+    background-image: url(../../img/icons/mg_inst_c60000.svg);
+}
+#num {
+    background-image: url(../../img/icons/mg_num_c60000.svg);
+}

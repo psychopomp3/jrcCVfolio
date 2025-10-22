@@ -1,0 +1,135 @@
+/* ---------------------------------------------------------------------------------------- */
+/* LEARNINGS section                                                                        */
+/* ---------------------------------------------------------------------------------------- */
+#learnings {
+    /* background-color: rgba(255,165,0,.5); */
+    position: absolute;
+    top: 50%;
+    right: 50%;
+    transform: translate(-4.6vh, 8.7vh); /*init -6vh, 11vh*/
+    width: 32.5vh; /*ini 76*/
+    height: 31.9vh; /*ini 28*/
+    max-height: 31.9vh; /*ini 28*/
+    overflow: hidden;
+    text-align: left; /*ini right*/
+    /* display: flex; */
+    /* flex-direction: row-reverse; */
+    justify-content: flex-end;
+    /* align-items: flex-end; */
+    /* flex-wrap: wrap; */
+}
+/* #learnings div {
+    padding: 1vh;
+} */
+#L-glyphBar {
+    top: 0;
+    right: 0;
+    flex-direction: row-reverse;
+    margin: 0;
+}
+#learnings a {
+    background-image: url(../../img/icons/award.svg);
+    width: 75%;
+    height: 75%;
+}
+#learnings a:hover:after,
+#learnings a:focus:after {
+	left: -2.2vh;
+	transform: translate(-100%, -50%);
+}
+#learnings a:hover:before,
+#learnings a:focus:before {
+    content: "▶";
+	left: -2.3vh;
+}
+
+.LNGbloc  {
+    padding-bottom: .2vh;
+}
+.LNGbloc div {
+    /* background-color: darkcyan; */
+}
+
+#learnings div:nth-child(2) {
+    /* background-color: chocolate; */
+    width: 100%; /*pre33vh*/ /*ini34*/
+    /* height: 17vh; */ /*ini 100%*/
+    /* display: flex; */
+    /* flex-direction: column; */
+    /* justify-content: flex-end; */
+    margin-bottom: .3vh;
+    padding-left: .6vh; /*ini 0 1vh 0 1.5vh*/
+    border-bottom: .2vh solid gray;
+    text-align: left;
+}
+#learnings div:nth-child(2) div {
+    background-image: url(../../img/logos_lng/jlng_ceppic.webp);
+    background-size: contain;
+    background-position: left center;
+    background-repeat: no-repeat;
+    width: 13.5vh;
+    height: 5.4vh; /*ini 9vh*/
+    margin-left: .2vh;
+    float: right;
+}
+#learnings div:nth-child(3) {
+    /* display: none; */
+    /* background-color: aquamarine; */
+    width: 100%; /*pre 40vh*/ /*ini41*/
+    /* height: 7vh; */
+    list-style: none;
+    /* overflow-y: hidden; */
+    /* vertical-align: middle; */
+    margin-bottom: .3vh;
+    border-bottom: .2vh solid gray;
+}
+#learnings div:nth-child(3) div {
+    background-image: url(../../img/logos_lng/jlng_OCR1.webp);
+    background-size: contain;
+    background-position: left bottom;
+    background-repeat: no-repeat;
+    width: 8.5vh;
+    height: 5vh;
+    margin-right: .2vh;
+    float: left;
+}
+#learnings div:nth-child(4) {
+    /* background-color: violet; */
+    width: 100%; /*pre40vh*/ /*ini41*/
+    /* height: 4vh; */ /*pre6vh*/
+    height: fit-content;
+    list-style: none;
+    text-align: left;
+    /* overflow-y: hidden; */
+    margin-bottom: .3vh;
+    border-bottom: .2vh solid gray;
+}
+#learnings div:nth-child(4) div {
+    background-image: url(../../img/logos_lng/jlng_demos.webp);
+    background-size: cover;
+    background-position: left center;
+    background-repeat: no-repeat;
+    width: 8.5vh;
+    height: 4vh;
+    margin: .4vh .2vh 0 0;
+    float: left;
+}
+#learnings div:nth-child(5) {
+    /* background-color: burlywood; */
+    width: 100%; /*pre40vh*/ /*ini41*/
+    /* height: 11vh; */
+    list-style: none;
+/*     display: flex;
+    flex-direction: column;
+    justify-content: flex-end; */
+}
+#learnings div:nth-child(5) div {
+    background-image: url(../../img/logos_lng/jlng_centralemed2.webp);
+    background-size: contain;
+    background-position: left center;
+    background-repeat: no-repeat;
+    width: 8.5vh;
+    height: 6vh;
+    margin-right: .2vh;
+    float: left;
+}

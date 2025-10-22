@@ -1,0 +1,92 @@
+/* ---------------------------------------------------------------------------------------- */
+/* EXPERIENCES section                                                                      */
+/* ---------------------------------------------------------------------------------------- */
+#experiences {
+    /* background-color: rgba(255,69,0,.5); */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(7.8vh, -6.4vh); /*pre 10vh, -8vh*/
+    width: 29.3vh; /*pre72*/ /*init74 min66*/
+    height: 46.9vh; /*pre47*/ /*ini48*/
+    max-height: 46.9vh; /*pre47*/ /*ini48*/
+    overflow-y: hidden;
+    display: flex;
+    flex-direction: column; /*pre row*/
+}
+#E-glyphBar {
+    top: 0;
+    left: 0;
+    flex-direction: row;
+}
+#E-glyphBar a {
+    background-image: url(../../img/icons/briefcase.svg);
+}
+#E-glyphBar a:hover:after,
+#E-glyphBar a:focus:after {
+
+        right: -2.5vh;
+        transform: translate(100%, -50%);
+}
+#E-glyphBar a:hover:before,
+#E-glyphBar a:focus:before {
+        content: "◀";
+        right: -2.7vh;
+}
+
+
+#hypnopompe {
+    /* background-color: indigo; */
+    width: 100%; /*pre34 ini36 min28*/
+    margin: 0 0 .3vh 0;
+    padding: 0 0 .2vh 0; /*ini 0 1.6vh .3vh 1.6vh*/
+    border-bottom: .2vh solid gray;
+    list-style: none;
+}
+#hypnopompe div:first-child {
+    /* background-color: palevioletred; */
+    width: 100%;
+    height: 5.6vh; /*ini 9vh*/
+    background-image: url(../../img/jxp_H7-Text_404040_h220px.webp);
+    background-size: contain;
+    background-position: 65% center;
+    background-repeat: no-repeat;
+    margin-right: 1vh;
+    /* float: left; */
+}
+#hypnopompe :nth-child(2) {
+    /* background-color: khaki; */
+    padding-top: .2vh;
+}
+#hypnopompe li {
+    /* background-color: orangered; */
+}
+
+#protomed {
+    /* background-color: azure; */
+    width: 100%; /*ini36vh min35*/
+    margin-top: 0px;
+    padding: 0 0 0 .6vh; /*ini 0 1.6vh*/
+}
+#protomed div:first-child {
+    /* background-color: mediumvioletred; */
+    width: 100%;
+    height: 3.4vh; /*ini 6vh*/
+    background-image: url(../../img/jxp_ptm_h120px.webp);
+    background-size: contain;
+    background-position: 70% center;
+    background-repeat: no-repeat;
+    margin-right: 1vh;
+    position: relative;
+    /* float: left; */
+    /* transform: translateX(-1.5vh); */
+
+}
+#protomed div:nth-child(2) {
+    /* background-color: orange; */
+    padding-top: .2vh;
+}
+#protomed div:last-child {
+    /* background-color: tomato; */
+    margin-top: .7vh;
+}

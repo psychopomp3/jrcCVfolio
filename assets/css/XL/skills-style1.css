@@ -1,0 +1,115 @@
+/* ---------------------------------------------------------------------------------------- */
+/* SKILLS section                                                                           */
+/* ---------------------------------------------------------------------------------------- */
+#skills {
+    background-color: rgba(255,255,255,.5);
+    position: absolute;
+    bottom: 50%;
+    right: 50%;
+    transform: translate(-6vh, 1vh);
+    width: 76vh; /*ini78*/
+    height: 40vh; /*ini41*/
+    max-height: 40vh; /*ini41*/
+    overflow-y: hidden;
+    display: flex;
+    flex-direction: row-reverse;
+}
+#mainSkills {
+    /* background-color: slateblue; */
+    text-align: end;
+    list-style: none;
+    width: 36vh;
+}
+#mainSkills li {
+    margin-bottom: 2vh;
+}
+#logosContainer {
+    /* background-color: yellowgreen; */
+    display: flex;
+    flex-wrap: wrap;
+    width: 40vh; /*ini42 min38*/
+    justify-content: flex-end;
+    align-items: center;
+    
+}
+.logoSkill {
+    /* background-color: forestgreen; */
+    width: 9vh;
+    height: 9vh;
+    max-width: 236px;
+    max-height: 236px;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-right: .5vh;
+}
+.logoSkillDbl {
+    /* background-color: forestgreen; */
+    width: 18vh;
+    height: 9vh;
+    max-width: 472px;
+    max-height: 236px;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0 .75vh 0 .25vh;
+}
+#Lhtml {
+    background-image: url(../../img/logos_sk/jsk_htmlcss.webp);
+}
+#Ljs {
+    background-image: url(../../img/logos_sk/jsk_js.webp);
+}
+#Lnodereact {
+    background-image: url(../../img/logos_sk/jsk_nodereact.webp);
+}
+#Lgit {
+    background-image: url(../../img/logos_sk/jsk_git.webp);
+}
+#Lphp {
+    background-image: url(../../img/logos_sk/jsk_php.webp);
+}
+#Lsql {
+    background-image: url(../../img/logos_sk/jsk_mysql.webp);
+}
+#Lsymf {
+    background-image: url(../../img/logos_sk/jsk_symf.webp);
+}
+#Ldockware {
+    background-image: url(../../img/logos_sk/jsk_dockware.webp);
+}
+#Lpens {
+    background-image: url(../../img/logos_sk/jsk_drawing.webp);
+}
+#Ladobe {
+    background-image: url(../../img/logos_sk/jsk_adobe.webp);
+}
+
+#Lsolidw {
+    background-image: url(../../img/logos_sk/jsk_solidw.webp);
+}
+#Lenglish {
+    background-image: url(../../img/logos_sk/jsk_english.webp);
+}
+#Lwin {
+    background-image: url(../../img/logos_sk/jsk_windows.webp);
+}
+
+#S-glyphBar {
+    bottom: 0;
+    right: 0;
+    flex-direction: row-reverse;
+}
+#skills a {
+    background-image: url(../../img/icons/thumbs-up.svg);
+}
+#S-glyphBar a:hover:after,
+#S-glyphBar a:focus:after {
+	left: -2.9vh;
+	transform: translate(-100%, -50%);
+}
+#S-glyphBar a:hover:before,
+#S-glyphBar a:focus:before {
+    content: "▶";
+	left: -3vh;
+}

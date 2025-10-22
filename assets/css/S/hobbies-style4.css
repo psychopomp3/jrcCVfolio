@@ -1,0 +1,56 @@
+/* ---------------------------------------------------------------------------------------- */
+/* HOBBIES section                                                                          */
+/* ---------------------------------------------------------------------------------------- */
+#hobbies {
+    justify-content: flex-end;
+    align-items: center;
+    overflow: hidden;
+    margin-bottom: 2vh;
+}
+#H-glyphBar {
+    top: 0;
+    left: 0;
+    flex-direction: row;
+}
+#hobbies a {
+    background-image: url(../../img/icons/heart.svg);
+}
+
+.iconHobby {
+    width: 8vh;
+    height: 8vh;
+    max-width: 201px;
+    max-height: 201px;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+}
+
+#hobbiesIconsContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+#hobbiesIconsContainer :nth-child(1) {
+    background-image: url(../../img/logos_hob/jhob_cd.webp);
+    margin-left: 8vh;
+}
+#hobbiesIconsContainer :nth-child(2) {
+    background-image: url(../../img/logos_hob/jhob_3dprint.webp);
+}
+#hobbiesIconsContainer :nth-child(3) {
+    background-image: url(../../img/logos_hob/jhob_vo.webp);
+}
+#hobbiesIconsContainer :nth-child(4) {
+    background-image: url(../../img/logos_hob/jhob_livre.webp);
+}
+#hobbiesIconsContainer :nth-child(5) {
+    background-image: url(../../img/logos_hob/jhob_gaming.webp);
+}
+#hobbiesIconsContainer :nth-child(6) {
+    background-image: url(../../img/logos_hob/jhob_retrog.webp);
+}
+#hobbiesIconsContainer :nth-child(7) {
+    background-image: url(../../img/logos_hob/jhob_cuiz.webp);
+}

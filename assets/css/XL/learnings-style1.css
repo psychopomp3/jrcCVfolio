@@ -1,0 +1,127 @@
+/* ---------------------------------------------------------------------------------------- */
+/* LEARNINGS section                                                                        */
+/* ---------------------------------------------------------------------------------------- */
+#learnings {
+    /* background-color: rgba(255,165,0,.5); */
+    position: absolute;
+    top: 50%;
+    right: 50%;
+    transform: translate(-6vh, 11vh);
+    width: 76vh; /*ini78*/
+    height: 28vh; /*29*/
+    max-height: 28vh; /*29*/
+    overflow-y: hidden;
+    text-align: right;
+    /* display: flex; */
+    /* flex-direction: row-reverse; */
+    justify-content: flex-end;
+    /* align-items: flex-end; */
+    /* flex-wrap: wrap; */
+}
+/* #learnings div {
+    padding: 1vh;
+} */
+#L-glyphBar {
+    top: 0;
+    right: 0;
+    flex-direction: row-reverse;
+    margin: 0;
+}
+#L-glyphBar a {
+    background-image: url(../../img/icons/award.svg);
+    width: 75%;
+    height: 75%;
+}
+#L-glyphBar a:hover:after,
+#L-glyphBar a:focus:after {
+	left: -2.3vh;
+	transform: translate(-100%, -50%);
+}
+#L-glyphBar a:hover:before,
+#L-glyphBar a:focus:before {
+    content: "▶";
+	left: -2.4vh;
+}
+
+#learnings div:nth-child(2) {
+    /* background-color: chocolate; */
+    width: 33vh; /*ini34*/
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    float: right;
+    margin-bottom: .5vh;
+    padding: 0 1vh 0 1.7vh;
+}
+#learnings div:nth-child(2) div {
+    width: 12vh;
+    height: 8vh;
+    background-image: url(../../img/logos_lng/jlng_ceppic.webp);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-bottom: .3vh;
+}
+#learnings div:nth-child(3) {
+    /* background-color: aquamarine; */
+    width: 40vh; /*ini41*/
+    /* height: 7vh; */
+    list-style: none;
+    overflow-y: hidden;
+    margin-bottom: .3vh;
+    vertical-align: middle;
+    margin-bottom: .5vh;
+    padding: 0 1vh .3vh 0;
+    border-bottom: .3vh solid gray;
+}
+#learnings div:nth-child(3) div {
+    width: 10vh;
+    height: 6vh;
+    background-image: url(../../img/logos_lng/jlng_OCR1.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-right: 1vh;
+    float: left;
+}
+#learnings div:nth-child(4) {
+    /* background-color: violet; */
+    width: 40vh; /*ini41*/
+    /* height: 5.6vh; */
+    list-style: none;
+    /* overflow-y: hidden; */
+    margin-bottom: .5vh;
+    padding: 0 1vh .3vh 0;
+    border-bottom: .3vh solid gray;
+}
+#learnings div:nth-child(4) div {
+    width: 10vh;
+    height: 5.5vh;
+    background-image: url(../../img/logos_lng/jlng_demos.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-right: 1vh;
+    float: left;
+}
+#learnings div:nth-child(5) {
+    /* background-color: burlywood; */
+    width: 40vh; /*ini41*/
+    /* height: 11vh; */
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-right: 1vh;
+}
+#learnings div:nth-child(5) div {
+    width: 20vh;
+    height: 5.8vh;
+    background-image: url(../../img/logos_lng/jlng_centralemed3.webp);
+    background-size: contain;
+    background-position: left center;
+    background-repeat: no-repeat;
+    /* margin-bottom: .3vh; */
+    float: left;
+}

@@ -1,0 +1,81 @@
+/* ---------------------------------------------------------------------------------------- */
+/* EXPERIENCES section                                                                      */
+/* ---------------------------------------------------------------------------------------- */
+#experiences {
+    /* background-color: rgba(255,69,0,.5); */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(10vh, -8vh);
+    width: 72vh; /*init74 min66*/
+    height: 47vh; /*ini48*/
+    max-height: 47vh; /*ini48*/
+    overflow-y: hidden;
+    display: flex;
+    flex-direction: row;
+}
+#E-glyphBar {
+    top: 0;
+    left: 0;
+    flex-direction: row;
+}
+#E-glyphBar a {
+    background-image: url(../../img/icons/briefcase.svg);
+}
+#E-glyphBar a:hover:after,
+#E-glyphBar a:focus:after {
+    right: -3vh;
+	transform: translate(100%, -50%);
+}
+#E-glyphBar a:hover:before,
+#E-glyphBar a:focus:before {
+    content: "◀";
+	right: -3vh;
+}
+
+#hypnopompe {
+    /* background-color: indigo; */
+    width: 34vh; /*ini36 min28*/
+    margin-top: 0px;
+    padding: 0 1.6vh;
+}
+#hypnopompe div:first-child {
+    /* background-color: palevioletred; */
+    background-image: url(../../img/jxp_H7-Text_404040_h220px.webp);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 9vh;
+    margin-bottom: 1vh;
+}
+#hypnopompe li:nth-child(3) {
+    /* background-color: orangered; */
+}
+
+#protomed {
+    /* background-color: azure; */
+    width: 36vh; /*ini36 min35*/
+    margin-top: 0px;
+    padding-left: 1.6vh;
+}
+#protomed div:first-child {
+    /* background-color: mediumvioletred; */
+    background-image: url(../../img/jxp_ptm_h120px.webp);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 6vh;
+    margin-bottom: 1vh;
+}
+#protomed div:nth-child(2) {
+    /* background-color: orange; */
+}
+#protomed div:last-child {
+    /* background-color: tomato; */
+    margin-top: 1vh;
+}
+
+#hypnopompe h3, #protomed h3 {
+    /* color: blueviolet; */
+    margin: 1.5vh 0 1vh 0;
+}

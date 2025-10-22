@@ -1,0 +1,73 @@
+/* ---------------------------------------------------------------------------------------- */
+/* COORDINATES section                                                                      */
+/* ---------------------------------------------------------------------------------------- */
+#coordinates {
+    /* background-color: rgba(0,255,0,.5); */
+    position: absolute;
+    bottom: 50%;
+    left: 50%;
+    transform: translate(7.8vh, -28vh); /*pre (10vh, -17vh)*/
+    width: 29.3vh; /*tablet min 23.7vh*/ /*pre31vh*/ /*ini33 min31*/
+    height: 12.5vh; /*pre22vh*/ /*ini23*/
+    max-height: 12.5vh; /*ini23*/
+    color: rgba(198,0,0,.8);
+    line-height: 1.6vh; /*ini 3.8vh*/
+    text-align: end;
+}
+
+#C-glyphBar {
+    bottom: 0;
+    left: 0;
+    flex-direction: row;
+}
+#C-glyphBar a {
+    background-image: url(../../img/icons/user.svg);
+}
+#C-glyphBar a:hover:after,
+#C-glyphBar a:focus:after {
+    right: -2.6vh;
+	transform: translate(100%, -50%);
+}
+#C-glyphBar a:hover:before,
+#C-glyphBar a:focus:before {
+    content: "◀";
+	right: -2.7vh;
+}
+
+#coordinates ul li {
+    /* background-color: teal; */
+    list-style: none;
+}
+
+#coordinates li a {
+    color: rgba(198,0,0,1);
+}
+
+#coordinates li svg {
+    width: 1.7vh;
+    height: 1.7vh;
+    /* background-color: yellow; */
+    /* background-image: url(../../img/heart-mod.svg); */
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    transform: translateY(.3vh);
+    margin: 0 .3vh 0 1vh;
+    z-index: 0;
+}
+#sit {
+    background-image: url(../../img/icons/mg_sit_c60000.svg);
+}
+#courriel {
+    background-image: url(../../img/icons/mg_at_c60000.svg);
+}
+#link {
+    background-image: url(../../img/icons/mg_link_c60000.svg);
+}
+#inst {
+    background-image: url(../../img/icons/mg_inst_c60000.svg);
+}
+#num {
+    background-image: url(../../img/icons/mg_num_c60000.svg);
+}

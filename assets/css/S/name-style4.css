@@ -1,0 +1,67 @@
+/* ---------------------------------------------------------------------------------------- */
+/* NAME section                                                                             */
+/* ---------------------------------------------------------------------------------------- */
+#name {
+    width: 44vh;
+    min-width: 44vh;
+    height: 18vh;
+    position: fixed;
+    top: 0;
+    background-image: url(../../img/midgraydeg.svg);
+    background-size:  cover;
+    background-position: top;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    vertical-align: bottom;
+    margin: 0 auto;
+    padding: 0;
+    z-index: 4;
+}
+#name :nth-child(1) {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    height: fit-content;
+    padding-bottom: 1.3vh;
+}
+#prenom {
+    font-family: 'Prenom';
+    font-style: italic;
+    font-size: 3.8vh;
+    letter-spacing: .15vh;
+    color: rgba(198,0,0,1);
+    margin-right: 1.7vh;
+    position: relative;
+    transform: translateY(0.3vh);
+}
+#nom {
+    font-family: 'Nom2';
+    text-transform: uppercase;
+    font-style: normal;
+    font-size: 2.6vh;
+    letter-spacing: .3vh;
+}
+h1 {
+    background-color: rgba(198,0,0,.8);
+    color: white;
+    font-family: 'Titres';
+    font-weight: normal;
+    font-size: 1.6vh;
+    letter-spacing: .5vh;
+    text-transform: uppercase;
+    text-align: center;
+    width: 100%;
+    height: fit-content;
+    margin: 0;
+    padding: 1vh 0;
+}
+#name :nth-child(3) {
+    background-color: rgba(255,255,255,.5);
+    height: fit-content;
+    padding: 1vh 0;
+}

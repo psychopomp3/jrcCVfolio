@@ -1,0 +1,84 @@
+/* ---------------------------------------------------------------------------------------- */
+/* COORDINATES section                                                                      */
+/* ---------------------------------------------------------------------------------------- */
+#coordinates {
+    color: rgba(198,0,0,.8);
+    line-height: 2.4vh;
+    text-align: end;
+}
+#C-glyphBar {
+    bottom: 0;
+    left: 0;
+    flex-direction: row;
+}
+#C-glyphBar a {
+    background-image: url(../../img/icons/user.svg);
+}
+
+#coordinates ul li {
+    list-style: none;
+}
+
+#coordinates li a {
+    color: rgba(198,0,0,1);
+}
+
+#coordinates li svg {
+    width: 1.7vh;
+    height: 1.7vh;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    transform: translateY(.3vh);
+    margin: 0 .3vh 0 1vh;
+    z-index: 1;
+}
+#sit {
+    background-image: url(../../img/icons/mg_sit_c60000.svg);
+}
+
+#courriel {
+    background-image: url(../../img/icons/mg_at_c60000.svg);
+}
+#link {
+    background-image: url(../../img/icons/mg_link_c60000.svg);
+}
+#inst {
+    background-image: url(../../img/icons/mg_inst_c60000.svg);
+}
+#num {
+    background-image: url(../../img/icons/mg_num_c60000.svg);
+}
+
+/* ---------------------------------------------------------------------------------------- */
+/* InfoBulle COORDINATES                                                                          */
+/* ---------------------------------------------------------------------------------------- */
+
+/* #C-glyphBar a:hover:after,
+#C-glyphBar a:focus:after {
+	content: attr(aria-label);
+	position: absolute;
+	top: 50%;
+	right: -1.1vh;
+	transform: translate(100%, -50%);
+	z-index: 2;
+	white-space: nowrap;
+	padding: 5px 14px;
+	background: rgba(198, 0, 0, .9);
+	color: white;
+	font-size: 1.3vh;
+}
+[aria-label]:hover:before,
+[aria-label]:focus:before {
+	content: "◀";
+	position: absolute;
+	top: 50%;
+	right: -1.2vh;
+	transform: translateY(-50%);
+	font-size: 1.6vh;
+	color: rgba(198, 0, 0, .9);
+}
+[aria-label]:focus {
+	outline: none;
+} */

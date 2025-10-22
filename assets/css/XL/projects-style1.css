@@ -1,0 +1,51 @@
+/* ---------------------------------------------------------------------------------------- */
+/* PROJECTS section                                                                          */
+/* ---------------------------------------------------------------------------------------- */
+#projects {
+    /* background-color: rgba(255,0,0,.5); */
+    position: absolute;
+    bottom: 50%;
+    left: 50%;
+    transform: translate(43vh, -17vh);
+    width: 39vh;
+    height: 22vh; /*23*/
+    max-height: 22vh; /*23*/
+    display: flex;
+    justify-content: end;
+    align-items: center;
+	overflow: hidden;
+    padding-right: .9vh;
+}
+
+#P-glyphBar {
+    bottom: 0;
+    left: 0;
+    flex-direction: row;
+}
+#P-glyphBar a {
+    background-image: url(../../img/icons/tool.svg);
+}
+#P-glyphBar a:hover:after,
+#P-glyphBar a:focus:after {
+    right: -2.9vh;
+	transform: translate(100%, -50%);
+}
+#P-glyphBar a:hover:before,
+#P-glyphBar a:focus:before {
+    content: "◀";
+	right: -2.9vh;
+}
+
+#projects > h3:nth-child(2) {
+	margin-left: 8.6vh;
+	margin-right: .6vh;
+	text-align: end;
+}
+
+#projects > a:last-child {
+	height: 9.6vh;
+	width: 9.6vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}

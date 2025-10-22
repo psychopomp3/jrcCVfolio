@@ -1,0 +1,31 @@
+/* ---------------------------------------------------------------------------------------- */
+/* PROJECTS PAGE                                                                                  */
+/* ---------------------------------------------------------------------------------------- */
+* {
+	margin: 0;
+	padding: 0;
+	/* color: white; */
+	background-color: rgba(0,0,0,0);
+	box-sizing: border-box;
+	font-family: 'Texte', Calibri, Arial, Helvetica, sans-serif;
+	font-size: 1.8vh;
+}
+
+body {
+	background: 
+		linear-gradient(to bottom, rgba(128,128,128,.2) 0%, rgba(128,128,128,0) 10vh),
+		linear-gradient(to left, rgba(64,64,64,.2) 0%, rgba(64,64,64,0) 10vw),
+		linear-gradient(to right, rgba(64,64,64,.2) 0%, rgba(64,64,64,0) 10vw),
+		linear-gradient(to top, rgba(32,32,32,.2) 0%, rgba(32,32,32,0) 10vh),
+		url(../img/midgraydeg.svg) no-repeat center / cover;
+	margin: 0;
+	padding: 0;
+	width: 100vw;
+	max-width: 100vw;
+	height: 100vh;
+	max-height: 100vh;
+	overflow: hidden;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
